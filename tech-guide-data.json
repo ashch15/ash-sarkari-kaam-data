@@ -1,7 +1,7 @@
 {
- "version": 2,
+ "version": 3,
  "lastUpdated": "27 December 2026",
- "message": "Latest Models And Prices Updated. Prices Are Approximate, Confirm With Seller Before Buying.",
+ "message": "Connect With Anaya Weekly Update Is Active. Prices Are Approximate, Confirm With Seller Before Buying.",
  "items": [
   {
    "cat": "Laptop",
@@ -15,7 +15,12 @@
    "avail": "Common Used, Lahore/Karachi/Multan",
    "score": 72,
    "verdict": "Sasta Aur Mazboot, Battery Check Lazmi",
-   "keys": "laptop sasta office study لیپ ٹاپ"
+   "keys": "laptop sasta office study لیپ ٹاپ",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -29,7 +34,12 @@
    "avail": "Common Used",
    "score": 76,
    "verdict": "Slim Aur Achi Screen, Office Ke Liye Best",
-   "keys": "elitebook hp office لیپ ٹاپ"
+   "keys": "elitebook hp office لیپ ٹاپ",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -43,7 +53,12 @@
    "avail": "Common Used",
    "score": 73,
    "verdict": "Parts Asaan, Qeemat Kam",
-   "keys": "dell latitude office"
+   "keys": "dell latitude office",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -57,7 +72,12 @@
    "avail": "Used, Bara Shehar",
    "score": 82,
    "verdict": "Keyboard Best, Lambay Kaam Ke Liye",
-   "keys": "thinkpad t14 typing"
+   "keys": "thinkpad t14 typing",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -71,7 +91,12 @@
    "avail": "Common Used",
    "score": 80,
    "verdict": "Office Aur Online Kaam Ke Liye Acha",
-   "keys": "dell 5410"
+   "keys": "dell 5410",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -85,7 +110,12 @@
    "avail": "Used, Limited",
    "score": 84,
    "verdict": "Ryzen Tez, Coding Ke Liye Acha",
-   "keys": "hp ryzen coding"
+   "keys": "hp ryzen coding",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -99,7 +129,12 @@
    "avail": "Used, Lahore/Multan",
    "score": 88,
    "verdict": "Awais Ke Budget Mein Best Choice",
-   "keys": "thinkpad t14 gen 2 best لیپ ٹاپ بہترین"
+   "keys": "thinkpad t14 gen 2 best لیپ ٹاپ بہترین",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -113,7 +148,12 @@
    "avail": "Used, Multan/Lahore/Karachi",
    "score": 89,
    "verdict": "Performance Aur Qeemat Ka Best Balance",
-   "keys": "elitebook 845 g8 ryzen best"
+   "keys": "elitebook 845 g8 ryzen best",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -127,7 +167,12 @@
    "avail": "Used Common",
    "score": 86,
    "verdict": "Slim, Battery Achi, Office Best",
-   "keys": "elitebook 840 g8"
+   "keys": "elitebook 840 g8",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -141,7 +186,12 @@
    "avail": "Used Common, Multan",
    "score": 84,
    "verdict": "Qeemat Kam, Kaam Pakka",
-   "keys": "dell 5420 sasta"
+   "keys": "dell 5420 sasta",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -155,7 +205,12 @@
    "avail": "Used Common",
    "score": 85,
    "verdict": "Halka Aur Premium, RAM Aksar Soldered",
-   "keys": "dell 7420 premium"
+   "keys": "dell 7420 premium",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -169,7 +224,12 @@
    "avail": "Used Limited",
    "score": 91,
    "verdict": "Naya Model, Lambay Arsay Ke Liye",
-   "keys": "thinkpad t14 gen 3"
+   "keys": "thinkpad t14 gen 3",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -183,7 +243,12 @@
    "avail": "Used Limited",
    "score": 90,
    "verdict": "12th Gen Tez, Qeemat Munasib",
-   "keys": "dell 5430 12th"
+   "keys": "dell 5430 12th",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -197,7 +262,12 @@
    "avail": "Used Kam, Order Par",
    "score": 92,
    "verdict": "Graphics Bhi Achi, Video Kaam Chalega",
-   "keys": "elitebook 845 g9"
+   "keys": "elitebook 845 g9",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -211,7 +281,12 @@
    "avail": "Used, Bara Shehar",
    "score": 90,
    "verdict": "Battery Aur Video Editing Best, RAM Upgrade Nahi",
-   "keys": "macbook m1 video editing"
+   "keys": "macbook m1 video editing",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -225,7 +300,12 @@
    "avail": "Used/New Limited",
    "score": 93,
    "verdict": "Halka, Tez, Mehnga",
-   "keys": "macbook m2"
+   "keys": "macbook m2",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -239,7 +319,12 @@
    "avail": "Used Limited",
    "score": 90,
    "verdict": "Gaming Ke Liye Asli Graphics Card",
-   "keys": "legion gaming game گیمنگ"
+   "keys": "legion gaming game گیمنگ",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -253,7 +338,12 @@
    "avail": "New/Used",
    "score": 88,
    "verdict": "Gaming Aur Editing Dono",
-   "keys": "victus gaming"
+   "keys": "victus gaming",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -267,7 +357,12 @@
    "avail": "Used Limited",
    "score": 87,
    "verdict": "GIS, CAD Aur Editing Ke Liye",
-   "keys": "precision gis cad editing"
+   "keys": "precision gis cad editing",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -281,7 +376,12 @@
    "avail": "Used Limited",
    "score": 85,
    "verdict": "Halka Workstation, GIS Ke Liye",
-   "keys": "zbook gis"
+   "keys": "zbook gis",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -295,7 +395,12 @@
    "avail": "New, Warranty Ke Saath",
    "score": 74,
    "verdict": "Naya Hai Lekin Is Qeemat Mein Features Kam, RAM/Processor Halka",
-   "keys": "hp new laptop naya"
+   "keys": "hp new laptop naya",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -309,7 +414,12 @@
    "avail": "New, Warranty Ke Saath",
    "score": 78,
    "verdict": "Naya Aur Warranty, Lekin Purana EliteBook Zyada Tez",
-   "keys": "ideapad new naya"
+   "keys": "ideapad new naya",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -323,7 +433,12 @@
    "avail": "New, Warranty Ke Saath",
    "score": 84,
    "verdict": "Naya Acha Hai Magar Mehnga, Purana T14 Gen 3 Sasta Paray Ga",
-   "keys": "inspiron new naya"
+   "keys": "inspiron new naya",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -337,7 +452,12 @@
    "avail": "New Limited, Order Par",
    "score": 94,
    "verdict": "Latest ThinkPad, 5 Saal Aaram Se Chalega",
-   "keys": "thinkpad t14 gen 5 latest naya"
+   "keys": "thinkpad t14 gen 5 latest naya",
+   "tier": "Latest",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -351,7 +471,12 @@
    "avail": "New Limited, Order Par",
    "score": 94,
    "verdict": "Latest EliteBook, Graphics Bhi Tez",
-   "keys": "elitebook 845 g11 latest naya"
+   "keys": "elitebook 845 g11 latest naya",
+   "tier": "Latest",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -365,7 +490,12 @@
    "avail": "New, Bara Shehar",
    "score": 94,
    "verdict": "Latest Air, Battery Aur Editing Best",
-   "keys": "macbook air m3 latest"
+   "keys": "macbook air m3 latest",
+   "tier": "Latest",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Laptop",
@@ -379,7 +509,12 @@
    "avail": "New Limited",
    "score": 95,
    "verdict": "Sab Se Latest Air, Lambay Arsay Ke Liye",
-   "keys": "macbook air m4 latest naya"
+   "keys": "macbook air m4 latest naya",
+   "tier": "Latest",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -393,7 +528,12 @@
    "avail": "PTA Official Common",
    "score": 78,
    "verdict": "Rozana Istemal Ke Liye Acha",
-   "keys": "samsung a15 mobile موبائل"
+   "keys": "samsung a15 mobile موبائل",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -407,7 +547,12 @@
    "avail": "PTA Official",
    "score": 80,
    "verdict": "Camera Aur Screen Qeemat Mein Best",
-   "keys": "redmi note 13 camera"
+   "keys": "redmi note 13 camera",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -421,7 +566,12 @@
    "avail": "PTA Official",
    "score": 84,
    "verdict": "Camera Shauqeen Ke Liye",
-   "keys": "redmi note 13 pro camera"
+   "keys": "redmi note 13 pro camera",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -435,7 +585,12 @@
    "avail": "PTA Official",
    "score": 85,
    "verdict": "Samsung Bharosa, Updates Lambay",
-   "keys": "samsung a35"
+   "keys": "samsung a35",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -449,7 +604,12 @@
    "avail": "PTA, Stock Kam Hota Ja Raha",
    "score": 88,
    "verdict": "Premium Feel, Camera Acha",
-   "keys": "samsung a55 camera"
+   "keys": "samsung a55 camera",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -463,7 +623,12 @@
    "avail": "Used PTA Check Lazmi",
    "score": 89,
    "verdict": "Camera Sab Se Natural, PTA Tax Check",
-   "keys": "pixel 8 camera"
+   "keys": "pixel 8 camera",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -477,7 +642,12 @@
    "avail": "Used PTA Check Lazmi",
    "score": 91,
    "verdict": "Camera King, Mehnga",
-   "keys": "pixel 8 pro camera"
+   "keys": "pixel 8 pro camera",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -491,7 +661,12 @@
    "avail": "PTA Approved Used",
    "score": 86,
    "verdict": "Video Best, Battery Check Lazmi",
-   "keys": "iphone 13 apple"
+   "keys": "iphone 13 apple",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -505,7 +680,12 @@
    "avail": "PTA Approved Limited",
    "score": 90,
    "verdict": "Video Aur Performance Best",
-   "keys": "iphone 15"
+   "keys": "iphone 15",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -519,7 +699,12 @@
    "avail": "PTA Official",
    "score": 79,
    "verdict": "Gaming Qeemat Mein Acha",
-   "keys": "infinix gaming game"
+   "keys": "infinix gaming game",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -533,7 +718,12 @@
    "avail": "PTA Official",
    "score": 80,
    "verdict": "Selfie Camera Acha",
-   "keys": "tecno camon camera"
+   "keys": "tecno camon camera",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -547,7 +737,12 @@
    "avail": "PTA Limited",
    "score": 85,
    "verdict": "Zoom Camera Is Qeemat Mein Khas",
-   "keys": "realme zoom camera"
+   "keys": "realme zoom camera",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -561,7 +756,12 @@
    "avail": "PTA Limited",
    "score": 90,
    "verdict": "Gaming Performance Qeemat Mein Best",
-   "keys": "poco gaming game"
+   "keys": "poco gaming game",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -575,7 +775,12 @@
    "avail": "PTA Used/Official Kam",
    "score": 91,
    "verdict": "Chhota Flagship, Har Kaam Tez",
-   "keys": "samsung s23 flagship gaming"
+   "keys": "samsung s23 flagship gaming",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -589,7 +794,12 @@
    "avail": "Used PTA Check Lazmi",
    "score": 85,
    "verdict": "Purana Flagship Camera, Naye Mid-Range Se Behtar",
-   "keys": "pixel 7 used purana camera"
+   "keys": "pixel 7 used purana camera",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -603,7 +813,12 @@
    "avail": "Used PTA Check Lazmi",
    "score": 83,
    "verdict": "Purana Flagship Tez, Battery Check Lazmi",
-   "keys": "samsung s21 used purana"
+   "keys": "samsung s21 used purana",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -617,7 +832,12 @@
    "avail": "PTA Approved Used",
    "score": 82,
    "verdict": "Purana iPhone Video Acha, Battery Health Check",
-   "keys": "iphone 12 used purana"
+   "keys": "iphone 12 used purana",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -631,7 +851,12 @@
    "avail": "Used PTA",
    "score": 70,
    "verdict": "Sasta Purana, Rozana Kaam Ke Liye",
-   "keys": "redmi note 11 used purana sasta"
+   "keys": "redmi note 11 used purana sasta",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -645,7 +870,12 @@
    "avail": "PTA Official",
    "score": 86,
    "verdict": "Portrait Camera Acha",
-   "keys": "vivo v30 camera"
+   "keys": "vivo v30 camera",
+   "tier": "",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -659,7 +889,12 @@
    "avail": "PTA Official",
    "score": 89,
    "verdict": "Latest A Series, Updates Lambay",
-   "keys": "samsung a56 latest naya camera"
+   "keys": "samsung a56 latest naya camera",
+   "tier": "Latest",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -673,7 +908,12 @@
    "avail": "PTA Official Limited",
    "score": 95,
    "verdict": "Latest Flagship, Har Kaam Tez",
-   "keys": "samsung s25 latest flagship gaming"
+   "keys": "samsung s25 latest flagship gaming",
+   "tier": "Latest",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -687,7 +927,12 @@
    "avail": "PTA Approved Limited",
    "score": 93,
    "verdict": "Latest iPhone, Video Best",
-   "keys": "iphone 16 latest apple"
+   "keys": "iphone 16 latest apple",
+   "tier": "Latest",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -701,7 +946,12 @@
    "avail": "PTA Check Lazmi",
    "score": 92,
    "verdict": "Latest Pixel Camera, AI Features",
-   "keys": "pixel 9 latest camera"
+   "keys": "pixel 9 latest camera",
+   "tier": "Latest",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -715,7 +965,12 @@
    "avail": "PTA Official",
    "score": 86,
    "verdict": "Latest Note, Camera Aur Screen Achi",
-   "keys": "redmi note 14 pro latest camera"
+   "keys": "redmi note 14 pro latest camera",
+   "tier": "Latest",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   },
   {
    "cat": "Mobile",
@@ -729,7 +984,16 @@
    "avail": "PTA Limited",
    "score": 91,
    "verdict": "Latest Gaming, Battery Bari",
-   "keys": "poco x7 pro latest gaming"
+   "keys": "poco x7 pro latest gaming",
+   "tier": "Latest",
+   "trend": "",
+   "prevLo": 0,
+   "prevHi": 0,
+   "replacedBy": ""
   }
- ]
+ ],
+ "lastChecked": "27 December 2026",
+ "nextWeeklyCheck": "Monday 28 December 2026, approx 10:00 AM PKT",
+ "updatePolicy": "Weekly verified Pakistan price and model check by Anaya. Cheaper models move to Less Price category; a better new model in the same range is added and linked with replacedBy. Prices are approximate ranges, not live shop rates.",
+ "dataUrl": "https://raw.githubusercontent.com/ashch15/ash-sarkari-kaam-data/main/tech-guide-data.json"
 }
